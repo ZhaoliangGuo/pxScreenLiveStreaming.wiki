@@ -53,7 +53,6 @@ wHdr1.dwBytesRecorded: 87808 Bytes
 比如每次2048(ffmpeg编码时通过avcodec_fill_audio_frame可获取该值)
 那逻辑上应该怎么处理呢
 
-### 问题分析
-
-
-
+### 方案分析
+方案1: 将采集到的数据放在一个环形buffer中，依次取出来处理。
+方案2: 用一个大的buffer，采集到数据后，放在该buffer的尾部，处理时从头部取数据。(需要加锁进行保护)
