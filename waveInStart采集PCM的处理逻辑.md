@@ -2,6 +2,7 @@
 ### 问题描述
 
 采用waveInStart来采集麦克风的声音。
+
 音频参数:
 ```        
         WAVEFORMATEX g_sWaveFormat;
@@ -53,4 +54,5 @@ wHdr1.dwBytesRecorded: 87808 Bytes
 
 ### 方案分析
 方案1: 将采集到的数据放在一个环形buffer中，依次取出来处理。
+
 方案2: 用一个大的buffer，采集到数据后，放在该buffer的尾部，处理时从头部取数据。(需要加锁进行保护)
