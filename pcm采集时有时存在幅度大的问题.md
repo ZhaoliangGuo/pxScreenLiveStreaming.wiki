@@ -1,1 +1,1 @@
-[pcm 采集时幅度大](https://github.com/ZhaoliangGuo/Resources/blob/master/images/audio_high_v.png)
+![pcm 采集时幅度大](https://github.com/ZhaoliangGuo/Resources/blob/master/images/audio_high_v.png)
